@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://my-db-container:5432/db
+    username: usr
+    password: pwd
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
